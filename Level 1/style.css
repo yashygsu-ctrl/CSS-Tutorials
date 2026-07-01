@@ -1,0 +1,25 @@
+*{
+    color:chocolate;
+}
+#headingOne{
+    color:yellow;
+}
+#headingTwo{
+    color:red;
+}
+#headingThree{
+    color:pink;
+}
+.class1{
+    color:darkgreen;
+    text-align:start;
+    font-weight: bold;
+    text-decoration: wavy;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+#para21{
+    line-height:50px;
+    text-transform:capitalize;
+}
+
+

@@ -1,0 +1,16 @@
+#box1{
+   font-size: 10px;
+    background-color: green;
+    height: 200px;
+    width: 200px;
+}
+#box2{
+    background-color: yellow;
+    
+    width:30%;
+    margin-left:10%;
+    font-size: 2em;
+    width: 5em;
+    width: 5rem;
+    height: 10vh;
+}

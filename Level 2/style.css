@@ -1,0 +1,11 @@
+.myclass{
+    text-align:center;
+    background-color:aquamarine;
+    height:100px;
+    width:100px;
+    border-width:5px;
+    border-style:solid;
+    border-color:red;
+    padding: 5px 10px 15px 20px;
+    margin: 50px;
+}

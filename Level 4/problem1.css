@@ -1,0 +1,44 @@
+body{
+    text-align: center;
+}
+#navbar{
+    border: 2px solid black;
+    height: 100px;
+    width: 100%;
+    position:fixed;
+    top: 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+a{
+    height: 50px;
+    width: 150px;
+    border: 2px solid black;
+}
+#Home{
+    background-color: aqua;
+}
+#About{
+    background-color: red;
+}
+#Profile{
+    background-color: pink;
+}
+#Contact{
+    background-color: yellow;
+}
+#outer{
+    height: 400px;
+    width: 400px;
+    background-color: blueviolet;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+#inner{
+    height: 100px;
+    width: 100px;
+    background-color: aquamarine;
+}
+
